@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Karupatti Mittai | VJS Food Industries</title>
+  <meta name="description" content="Get in touch with VJS Food Industries for orders, wholesale enquiries, or any questions about Karupatti Mittai chocolates." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="../index.html" class="nav-logo">
+        <span class="brand-name">Karupatti Mittai</span>
+        <span class="brand-sub">VJS Food Industries</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li>
+          <a href="#" class="btn btn-primary nav-cta order-now">🛒 Order Now</a>
+        </li>
+      </ul>
+
+      <div class="nav-toggle" id="navToggle" role="button" tabindex="0" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>›</span>
+        <span>Contact Us</span>
+      </nav>
+      <h1>Contact Us</h1>
+      <p>
+        We're open Monday to Saturday. Reach us via WhatsApp, phone, or email —
+        we'll get back to you quickly.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT MAIN SECTION ==================== -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- ====== LEFT: Contact Form ====== -->
+        <div class="contact-form-wrap fade-up">
+          <h3>Send Us a Message</h3>
+          <span class="sub">Fill in the form below. We'll reply via WhatsApp promptly.</span>
+
+          <form id="contactForm" novalidate>
+            <!-- Name field -->
+            <div class="form-group">
+              <label for="name">Your Full Name *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-control"
+                placeholder="e.g. Ravi Kumar"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <!-- Phone field -->
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-control"
+                placeholder="e.g. 9876543210 (10 digits)"
+                required
+                maxlength="10"
+                autocomplete="tel"
+              />
+            </div>
+
+            <!-- Subject field -->
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" class="form-control">
+                <option value="Order Enquiry">Order Enquiry</option>
+                <option value="Bulk / Distributor Order">Bulk / Distributor Order</option>
+                <option value="Product Information">Product Information</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <!-- Message field -->
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-control"
+                rows="5"
+                placeholder="Tell us what you need — product name, quantity, delivery location, etc."
+                required
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;padding:15px;">
+              💬 Send via WhatsApp
+            </button>
+
+            <p style="font-size:0.8rem;color:var(--text-light);margin-top:12px;text-align:center;">
+              Clicking the button will open WhatsApp with your message pre-filled.
+            </p>
+          </form>
+        </div>
+
+        <!-- ====== RIGHT: Contact Info ====== -->
+        <div class="contact-info fade-up">
+          <div class="section-header">
+            <span class="label">Get In Touch</span>
+            <h3>We're Here to Help</h3>
+            <p>
+              Reach our team directly via WhatsApp for the fastest response.
+              We're available Monday to Saturday, 9 AM – 7 PM.
+            </p>
+          </div>
+
+          <!-- Contact Cards -->
+          <div class="contact-cards">
+            <!-- WhatsApp / Sudhagar -->
+            <div class="contact-card">
+              <div class="contact-card-icon">💬</div>
+              <div class="contact-card-body">
+                <h4>WhatsApp Orders</h4>
+                <p>Sudhagar</p>
+                <a href="https://wa.me/917305448343" target="_blank" rel="noopener noreferrer">
+                  +91 73054 48343
+                </a>
+              </div>
+            </div>
+
+            <!-- Jeevetha -->
+            <div class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div class="contact-card-body">
+                <h4>Sales Contact</h4>
+                <p>Jeevetha</p>
+                <a href="tel:+919626894759">+91 96268 94759</a>
+              </div>
+            </div>
+
+            <!-- Office -->
+            <div class="contact-card">
+              <div class="contact-card-icon">🏢</div>
+              <div class="contact-card-body">
+                <h4>Office Line</h4>
+                <p>General Enquiries</p>
+                <a href="tel:+919363470895">+91 93634 70895</a>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-card">
+              <div class="contact-card-icon">📧</div>
+              <div class="contact-card-body">
+                <h4>Email Us</h4>
+                <p>For formal enquiries &amp; invoices</p>
+                <a href="mailto:vsjfoodIndustries2004@gmail.com">
+                  vsjfoodIndustries2004@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="contact-card">
+              <div class="contact-card-icon">📍</div>
+              <div class="contact-card-body">
+                <h4>Our Address</h4>
+                <p>
+                  No.14, Pallam Street,<br />
+                  Vayalathur Village,<br />
+                  Thiruvannamalai District,<br />
+                  Near Kanchipuram — PIN 631702,<br />
+                  Tamil Nadu, India
+                </p>
+              </div>
+            </div>
+          </div><!-- /contact-cards -->
+
+          <!-- Working Hours Box -->
+          <div class="hours-box">
+            <h4>🕐 Working Hours</h4>
+            <div class="hours-row">
+              <span class="day">Monday</span>
+              <span class="time">9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Tuesday</span>
+              <span class="time">9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Wednesday</span>
+              <span class="time">9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Thursday</span>
+              <span class="time">9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Friday</span>
+              <span class="time">9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Saturday</span>
+              <span class="time">9:00 AM – 5:00 PM <span class="badge-open">Open</span></span>
+            </div>
+            <div class="hours-row">
+              <span class="day">Sunday</span>
+              <span class="time closed">Holiday <span class="badge-closed">Closed</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section>
+
+  <!-- ==================== MAP SECTION ==================== -->
+  <section style="background:var(--cream-dark);padding:60px 0;">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">Find Us</span>
+        <h2>Our Location</h2>
+        <div class="divider"></div>
+        <p>Located in Vayalathur Village, Thiruvannamalai District — near Kanchipuram, Tamil Nadu.</p>
+      </div>
+
+      <!-- Map Placeholder (iframe embed would go here in production) -->
+      <div class="map-placeholder fade-up">
+        <div class="map-icon">🗺️</div>
+        <h4>VJS Food Industries</h4>
+        <p>
+          No.14, Pallam Street, Vayalathur Village,<br />
+          Thiruvannamalai District — PIN 631702
+        </p>
+        <a
+          href="https://maps.google.com/?q=Vayalathur+Village+Thiruvannamalai+District+Tamil+Nadu+631702"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          📍 Open in Google Maps
+        </a>
+        <p style="margin-top:14px;font-size:0.78rem;color:var(--text-light);">
+          * Near Kanchipuram · Thiruvannamalai District · Tamil Nadu
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content fade-up">
+        <h2>Ready to Order?</h2>
+        <p>
+          The fastest way to order is via WhatsApp. Tap below to start a chat
+          with us and place your order in minutes.
+        </p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-white order-now">💬 Order on WhatsApp</a>
+          <a href="products.html" class="btn btn-secondary" style="border-color:rgba(255,255,255,0.5);color:#fff;">
+            View Products
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">Karupatti Mittai</div>
+          <span class="brand-sub">VJS Food Industries</span>
+          <p>Bringing the ancient goodness of palm jaggery to your doorstep in the form of irresistible chocolates.</p>
+          <div class="footer-certs">
+            <span class="footer-cert-badge">✅ FSSAI Certified</span>
+            <span class="footer-cert-badge">📋 GST Registered</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="product-details.html">Product Details</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">₹5 Variety Jar</a></li>
+            <li><a href="products.html">₹10 Millets Jar</a></li>
+            <li><a href="#">Bulk Orders</a></li>
+            <li><a href="#">Distributor Enquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact-list">
+            <li><span class="icon">💬</span><span>WhatsApp: <a href="https://wa.me/917305448343" target="_blank" rel="noopener noreferrer">+91 73054 48343</a></span></li>
+            <li><span class="icon">📞</span><span><a href="tel:+919626894759">+91 96268 94759</a></span></li>
+            <li><span class="icon">📧</span><span><a href="mailto:vsjfoodIndustries2004@gmail.com">vsjfoodIndustries2004@gmail.com</a></span></li>
+            <li><span class="icon">📍</span><span>Vayalathur Village, Thiruvannamalai Dist — 631702</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 VJS Food Industries. All rights reserved.</p>
+        <p>Made with ❤️ in Thiruvannamalai, Tamil Nadu</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="whatsapp-float">
+    <span class="wa-tooltip">Order on WhatsApp</span>
+    <a href="#" class="whatsapp-btn" aria-label="Order on WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 32 32" fill="white">
+        <path d="M16.003 3C9.374 3 4 8.373 4 15.002c0 2.184.586 4.235 1.608 6.005L4 29l8.184-1.587A12.944 12.944 0 0 0 16.003 28C22.629 28 28 22.628 28 16.002 28 9.374 22.629 3 16.003 3Zm6.684 17.77c-.281.79-1.644 1.53-2.264 1.565-.578.033-1.12.273-3.775-.786-3.195-1.27-5.238-4.536-5.395-4.745-.157-.209-1.278-1.7-1.278-3.243s.809-2.305 1.094-2.619a1.152 1.152 0 0 1 .837-.393c.209 0 .418.004.6.012.193.008.452-.073.708.539.267.638.907 2.201.987 2.363.08.161.134.35.026.562-.107.212-.16.344-.317.53-.157.187-.33.418-.47.561-.157.157-.32.327-.138.641.183.314.811 1.337 1.74 2.164 1.196 1.067 2.205 1.397 2.519 1.554.314.157.498.131.682-.08.183-.21.784-.916 0 0 .993.158 1.607.51 1.802.716.195.206.195.612-.086 1.419Z"/>
+      </svg>
+    </a>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
